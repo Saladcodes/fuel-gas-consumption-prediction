@@ -1,4 +1,4 @@
-git remote add origin YOUR_URL# 🔥 Fuel Gas (FG) Prediction using LSSVR
+ Fuel Gas (FG) Prediction using LSSVR
 
 ---
 
